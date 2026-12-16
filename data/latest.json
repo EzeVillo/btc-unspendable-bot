@@ -1,9 +1,9 @@
 {
   "last_snapshot": {
-    "cutoff_utc": "2026-12-15T00:01:20.591Z",
-    "height": 980201,
-    "block_hash": "00000000000000000001158a3a4173807c41c85d6d57cafebab4bbccd9c35ff2",
-    "total_unspendable_sats": "23017901740",
-    "x_post_id": "2132627032903229521"
+    "cutoff_utc": "2026-12-16T00:01:13.923Z",
+    "height": 980338,
+    "block_hash": "00000000000000000001e600a2097af2ad00cd8a60f60f756cedcaf74acf24b6",
+    "total_unspendable_sats": "23018030781",
+    "x_post_id": "2132989395321999759"
   }
 }
